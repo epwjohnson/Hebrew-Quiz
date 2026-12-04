@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>A Path into Prayer</title>
+  <title>Hebrew Reading &amp; A Path into Prayer</title>
   <script>
     // Old links to the Friday evening practice (index.html#kiddush and so on) now live in kabbalat-shabbat.html
     if (location.hash.length > 1) location.replace('kabbalat-shabbat.html' + location.hash);
@@ -105,6 +105,12 @@
     }
   
     .topbar-inner { justify-content: flex-end; }
+    .hero h1 .t1 { display: block; }
+    .hero h1 .amp { display: block; font-size: 0.8em; line-height: 1.1; color: var(--gold-dim); }
+    .path .card { text-align: center; }
+    .path .card .he { text-align: center; }
+    .path .card p { text-wrap: balance; }
+    .path .card .btn { align-self: center; }
     .path { list-style: none; counter-reset: s; display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 10px; }
     .path li { counter-increment: s; position: relative; display: flex; }
     .path .card { flex: 1; padding: 22px 18px 18px; }
@@ -132,7 +138,7 @@
 
 <main>
   <header class="hero">
-    <h1>A Path into Prayer</h1>
+    <h1><span class="t1">Hebrew Reading</span><span class="amp">&amp;</span><span class="t1">A Path into Prayer</span></h1>
     <span class="he" lang="he">דֶּרֶךְ תְּפִלָּה</span>
     <span class="tr">DE-rech te-fi-LA</span>
     <div class="sub">Hebrew practice and service guides</div>
@@ -149,7 +155,7 @@
         <span class="btn">Learn to read</span>
       </a></li>
     <li><a class="card" href="blessings.html">
-        <span class="when">Home, synagogue, special moments</span>
+        <span class="when">Home and synagogue</span>
         <h2>Blessings</h2>
         <span class="he" lang="he">בְּרָכוֹת</span>
         <span class="tr">bra-CHOT</span>
@@ -169,35 +175,11 @@
         <h2>The High Holy Days</h2>
         <span class="he" lang="he">יָמִים נוֹרָאִים</span>
         <span class="tr">ya-MIM no-ra-IM</span>
-        <p>Guides to Rosh Hashanah and Yom Kippur that follow our machzorim page by page.</p>
+        <p>Guides to Rosh&nbsp;Hashanah and Yom&nbsp;Kippur that follow our machzorim page by page.</p>
         <span class="btn">Open the guides</span>
       </a></li>
   </ol>
 
-  <nav class="quick" aria-label="Jump straight to a prayer">
-    <span class="lead">Jump straight to:</span>
-    <a href="kabbalat-shabbat.html#hadlakat-nerot">Shabbat candles</a>
-    <a href="kabbalat-shabbat.html#kiddush">Kiddush</a>
-    <a href="kabbalat-shabbat.html#lecha-dodi">Lecha Dodi</a>
-    <a href="kabbalat-shabbat.html#shema-intro">Shema</a>
-    <a href="blessings.html#blessing-modeh">Modeh Ani</a>
-    <a href="blessings.html#blessing-food-bread">Ha-motzi</a>
-    <a href="blessings.html#blessing-havdalah">Havdalah</a>
-    <a href="rosh-hashanah.html#ts-shofar">The shofar</a>
-    <a href="rosh-hashanah.html#ts-avinu">Avinu Malkeinu</a>
-    <a href="yom-kippur.html#ts-kolnidrei">Kol Nidrei</a>
-  </nav>
-
-  <div class="later">
-    <div class="card soon">
-        <span class="when">Spring · coming soon</span>
-        <h2>Pesach</h2>
-        <span class="he" lang="he">פֶּסַח</span>
-        <span class="tr">PE-sach</span>
-        <p>A guide to the Seder and our Haggadah.</p>
-        <span class="btn">In preparation</span>
-      </div>
-  </div>
 </main>
 
 <script>
