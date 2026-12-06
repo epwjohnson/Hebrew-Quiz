@@ -145,6 +145,12 @@
     .bl-back:hover { color: var(--gold); }
     .bl-open-label { color: var(--gold); font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; text-align: center; margin: 16px 0 6px; }
     .bl-head { color: var(--gold); font-size: 0.8rem; letter-spacing: 0.08em; text-transform: uppercase; margin: 22px 0 8px; }
+    .map-btn { color: var(--gold); border-style: dashed; }
+    .map-btn.active { color: #fff; border-style: solid; }
+    .map-part { margin: 26px 0 10px; color: var(--gold); font-size: 1.05rem; font-weight: 600; letter-spacing: 0.02em; border-bottom: 1px solid var(--gold-dim); padding-bottom: 4px; }
+    .map-he { font-family: 'David Libre', serif; font-size: 1.15em; margin-left: 8px; color: var(--silver); font-weight: 400; }
+    .map-turn { margin: 22px 0 0; padding: 12px 16px; border: 1px solid var(--gold-dim); border-radius: 8px; background: rgba(212,168,83,0.07); color: var(--silver); line-height: 1.65; }
+    .amida-section-item.static { cursor: default; }
     .amida-landing-intro { color: var(--silver); line-height: 1.7; margin-bottom: 12px; font-size: 1rem; }
     .amida-landing-intro strong { color: var(--gold); font-weight: 600; }
     .amida-landing-intro em { color: var(--silver); font-style: italic; }
@@ -637,12 +643,13 @@
     <div class="layout">
       <div class="prayer-sidebar" id="prayer-select">
         <div class="nav-head"><span>Prayers</span><button id="nav-close" class="nav-close" type="button" aria-label="Close the prayer list">×</button></div>
+        <button class="prayer-btn map-btn" id="map-btn" type="button">Service map</button>
         <button class="prayer-btn active" data-prayer="hadlakat-nerot">Candles Blessing</button>
         <button class="prayer-btn" data-prayer="shalom-aleichem">Shalom Aleichem</button>
         <button class="prayer-btn" data-prayer="yedid-nefesh">Yedid Nefesh</button>
+        <button class="prayer-btn" data-prayer="lecha-dodi">L'cha Dodi</button>
         <button class="prayer-btn" data-prayer="mizmor-shir">Mizmor Shir</button>
         <button class="prayer-btn" data-prayer="tzadik-katamar">Tzadik Katamar</button>
-        <button class="prayer-btn" data-prayer="lecha-dodi">L'cha Dodi</button>
         <button class="prayer-btn" data-prayer="barchu">Barchu</button>
         <button class="prayer-btn" data-prayer="ahavat-olam">Ahavat Olam</button>
         <button class="prayer-btn amida-group-toggle" id="shema-toggle">Shema ▸</button>
@@ -674,6 +681,98 @@
       </div>
       <div class="main-column">
         <div class="quiz-card">
+
+          <!-- Service map -->
+          <div id="map-landing" class="hidden">
+            <div class="amida-landing-header">
+              <div class="amida-landing-title">לֵיל שַׁבָּת</div>
+              <div class="amida-landing-subtitle">The Friday evening service</div>
+            </div>
+            <p class="amida-landing-lead">Friday night at shul is really two services, one after the other. First comes <strong>Kabbalat Shabbat</strong>, a short service of songs and psalms that welcomes Shabbat in. Then, from Barchu, comes <strong>Ma'ariv</strong>, the evening prayer said every night of the year, with Shabbat woven into it. Tap any step to open it.</p>
+
+            <div class="map-part">Part 1 · Kabbalat Shabbat <span class="map-he">קַבָּלַת שַׁבָּת</span></div>
+            <p class="amida-landing-intro"><strong>Where it comes from.</strong> The Talmud tells of two rabbis who went out at dusk on Friday: one said "Come, let us go out to greet Shabbat the Queen", the other called "Come, O bride!" (Shabbat 119a). In 16th-century Safed, the kabbalists took this literally, walking out into the fields at sunset to welcome Shabbat. Their songs and psalms became this service, only about 450 years old: young, by the standards of Jewish prayer.</p>
+            <div class="amida-sections-list">
+              <div class="amida-section-item" data-prayer="hadlakat-nerot">
+                <div class="amida-section-name">Shabbat candles <span class="map-he">הַדְלָקַת נֵרוֹת</span></div>
+                <div class="amida-section-desc">The service opens with the lighting of the Shabbat candles, before Shalom Aleichem. Lighting them is the moment Shabbat begins.</div>
+              </div>
+              <div class="amida-section-item" data-prayer="shalom-aleichem">
+                <div class="amida-section-name">Shalom Aleichem <span class="map-he">שָׁלוֹם עֲלֵיכֶם</span></div>
+                <div class="amida-section-desc">Greeting the angels who, the Talmud says, walk home with us from synagogue on Friday night (Shabbat 119b).</div>
+              </div>
+              <div class="amida-section-item" data-prayer="yedid-nefesh">
+                <div class="amida-section-name">Yedid Nefesh <span class="map-he">יְדִיד נֶפֶשׁ</span></div>
+                <div class="amida-section-desc">A love poem to G_d by Elazar Azikri, one of the Safed kabbalists.</div>
+              </div>
+              <div class="amida-section-item" data-prayer="lecha-dodi">
+                <div class="amida-section-name">L'cha Dodi <span class="map-he">לְכָה דוֹדִי</span></div>
+                <div class="amida-section-desc">By Shlomo Alkabetz of Safed: the first letters of its verses spell his name. Everyone turns to the door for the last verse, <span class="heb-inline">בּוֹאִי כַלָּה</span>, to welcome the bride.</div>
+              </div>
+              <div class="amida-section-item" data-prayer="mizmor-shir">
+                <div class="amida-section-name">Mizmor Shir · Tzadik Katamar <span class="map-he">מִזְמוֹר שִׁיר</span></div>
+                <div class="amida-section-desc">Psalm 92, "a song for the Shabbat day", and its closing verses. Traditional services also sing six psalms before L'cha Dodi, one for each weekday; our service keeps a shorter form.</div>
+              </div>
+            </div>
+
+            <div class="map-turn"><strong>The turn: Barchu.</strong> With the call to prayer, a different and much older service begins: <strong>Ma'ariv</strong>, the evening prayer. Its shape goes back to the time of the Talmud, and from here the structure is the same as on any weeknight, with Shabbat added in.</div>
+
+            <div class="map-part">Part 2 · Ma'ariv <span class="map-he">מַעֲרִיב</span></div>
+            <div class="amida-sections-list">
+              <div class="amida-section-item" data-prayer="barchu">
+                <div class="amida-section-name">Barchu <span class="map-he">בָּרְכוּ</span></div>
+                <div class="amida-section-desc">The formal call to prayer, and the congregation's answer.</div>
+              </div>
+              <div class="amida-section-item" data-prayer="ahavat-olam">
+                <div class="amida-section-name">Ahavat Olam <span class="map-he">אַהֲבַת עוֹלָם</span></div>
+                <div class="amida-section-desc">The blessing before the Shema: G_d's love, shown through the gift of Torah.</div>
+              </div>
+              <div class="amida-section-item" data-landing="shema-intro">
+                <div class="amida-section-name">The Shema <span class="map-he">שְׁמַע</span></div>
+                <div class="amida-section-desc">"Hear, O Israel": the central declaration of Jewish faith, with V'ahavta.</div>
+              </div>
+              <div class="amida-section-item" data-prayer="shema-mi-chamocha">
+                <div class="amida-section-name">Mi chamocha <span class="map-he">מִי כָמֹכָה</span></div>
+                <div class="amida-section-desc">The Song at the Sea, and the blessing for redemption, "who has redeemed Israel".</div>
+              </div>
+              <div class="amida-section-item" data-prayer="hashkiveinu">
+                <div class="amida-section-name">Hashkiveinu <span class="map-he">הַשְׁכִּיבֵנוּ</span></div>
+                <div class="amida-section-desc">A prayer for protection through the night, traditionally said here. <strong>Westminster leaves it out on Friday nights</strong>, so the booklet prints it separately, after Aleinu.</div>
+              </div>
+              <div class="amida-section-item" data-prayer="vshamru">
+                <div class="amida-section-name">V'shamru <span class="map-he">וְשָׁמְרוּ</span></div>
+                <div class="amida-section-desc">The Shabbat addition: "the children of Israel shall keep Shabbat", an everlasting covenant.</div>
+              </div>
+              <div class="amida-section-item" data-landing="amida-intro">
+                <div class="amida-section-name">The Amida <span class="map-he">עֲמִידָה</span></div>
+                <div class="amida-section-desc">The standing prayer. On Shabbat it has seven blessings instead of the weekday nineteen: the middle one is about Shabbat itself, and includes Vayechulu, the end of the creation story.</div>
+              </div>
+            </div>
+
+            <div class="map-part">Ending the service</div>
+            <div class="amida-sections-list">
+              <div class="amida-section-item" data-prayer="aleinu">
+                <div class="amida-section-name">Aleinu <span class="map-he">עָלֵינוּ</span></div>
+                <div class="amida-section-desc">"It is for us to praise": looking forward to the day when the whole world recognises one G_d.</div>
+              </div>
+              <div class="amida-section-item" data-prayer="kaddish">
+                <div class="amida-section-name">Mourner's Kaddish <span class="map-he">קַדִּישׁ</span></div>
+                <div class="amida-section-desc">Said by those in mourning or marking a yahrzeit, with the congregation answering.</div>
+              </div>
+              <div class="amida-section-item" data-prayer="adon-olam">
+                <div class="amida-section-name">Adon Olam · Yigdal <span class="map-he">אֲדוֹן עוֹלָם</span></div>
+                <div class="amida-section-desc">The closing poems (piyyutim), sung together.</div>
+              </div>
+            </div>
+
+            <div class="map-part">After the service</div>
+            <div class="amida-sections-list">
+              <div class="amida-section-item" data-prayer="kiddush">
+                <div class="amida-section-name">Kiddush <span class="map-he">קִדּוּשׁ</span></div>
+                <div class="amida-section-desc">A communal Kiddush, with the traditional blessings over wine and bread, is held after the service.</div>
+              </div>
+            </div>
+          </div>
 
           <!-- Shema landing page -->
           <div id="shema-landing" class="hidden">
@@ -1547,7 +1646,7 @@
 
       "hashkiveinu": {
         name: "Hashkiveinu",
-        note: "Said after Mi chamocha, asking for protection through the night. It is the evening's counterpart to the Shema's \"when you lie down\".",
+        note: "A prayer for protection through the night, traditionally said after Mi chamocha. Westminster leaves it out on Friday nights, so our booklet prints it separately, after Aleinu.",
         lines: [
           { hebrew: "הַשְׁכִּיבֵנוּ אָבִינוּ לְשָׁלוֹם", transliteration: "hashkivenu avinu leshalom", stress: "hash-ki-VE-nu a-VI-nu le-sha-LOM", english: "Cause us, our Father, to lie down in peace," },
           { hebrew: "וְהַעֲמִידֵנוּ מַלְכֵּנוּ לְחַיִּים", transliteration: "vehaamidenu malkenu lechayim", stress: "ve-ha-a-mi-DE-nu mal-KE-nu le-cha-YIM", english: "and raise us up again, our King, to life." },
@@ -1976,10 +2075,30 @@
       });
       // Landing pages
       document.querySelectorAll('.bl-chooser-btn').forEach(b => b.classList.remove('active'));
-      ['amida-landing','shema-landing','chanukah-landing','blessings-landing','bl-everyday-landing','bl-meals-landing','bl-shabbat-landing','bl-synagogue-landing','bl-moments-landing'].forEach(id => {
+      const mb = document.getElementById('map-btn'); if (mb) mb.classList.remove('active');
+      ['map-landing','amida-landing','shema-landing','chanukah-landing','blessings-landing','bl-everyday-landing','bl-meals-landing','bl-shabbat-landing','bl-synagogue-landing','bl-moments-landing'].forEach(id => {
         const p = document.getElementById(id); if (p) p.classList.add('hidden');
       });
     }
+
+    // Service map
+    function showServiceMap() {
+      closeAllGroups();
+      document.getElementById('map-landing').classList.remove('hidden');
+      document.getElementById('quiz-area').classList.add('hidden');
+      document.getElementById('completion').classList.add('hidden');
+      document.getElementById('quiz-controls').classList.add('hidden');
+      document.getElementById('sung-version-bar').classList.add('hidden');
+      prayerBtns.forEach(btn => btn.classList.remove('active'));
+      document.getElementById('map-btn').classList.add('active');
+      updateSungVersionBar();
+      setLandingHash('service-map');
+      requestAnimationFrame(() => { updateNavCurrent(); scrollToPractice(); revealInSidebar(document.getElementById('map-btn')); });
+    }
+    document.getElementById('map-btn').addEventListener('click', showServiceMap);
+    document.querySelectorAll('#map-landing .amida-section-item[data-prayer]').forEach(item => {
+      item.addEventListener('click', () => switchPrayer(item.dataset.prayer));
+    });
 
     // Shema group
     const shemaToggle = document.getElementById('shema-toggle');
@@ -3571,7 +3690,7 @@
       try { history.replaceState(null, '', '#' + id); } catch (e) { /* address can't be changed here; links still work on the live site */ }
     }
     function setLandingHash(id) { setAddressHash(id); }
-    const LANDING_LINKS = { 'shema-intro': showShemaLanding, 'amida-intro': showAmidaLanding };
+    const LANDING_LINKS = { 'service-map': showServiceMap, 'shema-intro': showShemaLanding, 'amida-intro': showAmidaLanding };
     function landingFromHash() {
       return LANDING_LINKS[decodeURIComponent(location.hash.slice(1))] || null;
     }
@@ -3595,7 +3714,7 @@
 
     const shareBtn = document.getElementById('share-btn');
     const SHARE_ICON = shareBtn.innerHTML;
-    const LANDING_NAMES = { 'shema-intro': 'Shema', 'amida-intro': 'Amida' };
+    const LANDING_NAMES = { 'service-map': 'Service map', 'shema-intro': 'Shema', 'amida-intro': 'Amida' };
 
     // Line count and SR switch only apply when a line is on screen (hidden on landing pages)
     const toolRow = document.querySelector('.tool-row');
