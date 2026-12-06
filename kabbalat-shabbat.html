@@ -624,6 +624,7 @@
       <div class="tool-right">
         <button id="kbd-help-btn" class="tool-icon desk-only" type="button" title="Keyboard shortcuts" aria-label="Keyboard shortcuts"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M9.5 9.5a2.6 2.6 0 1 1 3.6 2.4c-.7.3-1.1.9-1.1 1.6v.6"/><path d="M12 17.2v.1"/></svg></button>
         <button id="share-btn" class="tool-icon" type="button" title="Copy a link to this page" aria-label="Share a link to this page"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg></button>
+        <button id="map-icon-btn" class="tool-icon" type="button" title="Service map" aria-label="Back to the service map"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2z"/><path d="M9 4v14"/><path d="M15 6v14"/></svg></button>
         <button id="home-btn" class="tool-icon" type="button" title="Home: all the guides" aria-label="Home: all the guides"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h5v-6h4v6h5V10"/></svg></button>
         <div class="quiz-only" style="display: flex;">
       <div style="display: flex; align-items: center; gap: 5px; background: var(--bg-input); border: 1px solid var(--gold-dim); border-radius: 20px; padding: 3px;">
@@ -707,7 +708,7 @@
               </div>
               <div class="amida-section-item" data-prayer="lecha-dodi">
                 <div class="amida-section-name">L'cha Dodi <span class="map-he">לְכָה דוֹדִי</span></div>
-                <div class="amida-section-desc">By Shlomo Alkabetz of Safed: the first letters of its verses spell his name. Everyone turns to the door for the last verse, <span class="heb-inline">בּוֹאִי כַלָּה</span>, to welcome the bride.</div>
+                <div class="amida-section-desc">By Shlomo Alkabetz of Safed: the first letters of its verses spell his name. For the last verse everyone <strong>stands and turns to face the door</strong> to welcome the bride, <strong>bowing at each</strong> <span class="heb-inline">בּוֹאִי כַלָּה</span>.</div>
               </div>
               <div class="amida-section-item" data-prayer="mizmor-shir">
                 <div class="amida-section-name">Mizmor Shir · Tzadik Katamar <span class="map-he">מִזְמוֹר שִׁיר</span></div>
@@ -1222,8 +1223,9 @@
           { hebrew: "כִּי הִיא מְקוֹר הַבְּרָכָה", transliteration: "ki hi mekor habracha", stress: "ki hi me-KOR ha-bra-CHA", english: "For she is the source of blessing" },
           { hebrew: "מֵרֹאשׁ מִקֶּדֶם נְסוּכָה", transliteration: "merosh mikedem nesucha", stress: "me-ROSH mi-KE-dem ne-su-CHA", english: "From the beginning, from of old, she was chosen" },
           { hebrew: "סוֹף מַעֲשֶׂה בְּמַחֲשָׁבָה תְּחִלָּה", transliteration: "sof maaseh bemachshava tchila", stress: "sof ma-a-SEH be-mach-sha-VA tchi-LA", english: "Last in deed, first in thought" },
-          { hebrew: "בּוֹאִי בְשָׁלוֹם עֲטֶרֶת בַּעְלָהּ", transliteration: "boi veshalom ateret baala", stress: "bo-I ve-sha-LOM a-TE-ret ba-a-LA", english: "Come in peace, crown of her husband" },
-          { hebrew: "גַּם בְּשִׂמְחָה וּבְצָהֳלָה", transliteration: "gam besimcha uvtzhala", stress: "gam be-sim-CHA uv-tzha-LA", english: "With joy and jubilation" },
+          { hebrew: "בּוֹאִי בְשָׁלוֹם עֲטֶרֶת בַּעְלָהּ", transliteration: "boi veshalom ateret baala", stress: "bo-I ve-sha-LOM a-TE-ret ba-a-LA", english: "Come in peace, crown of her husband",
+            notes: ["For this last verse everyone <strong>stands and turns to face the door</strong>, welcoming Shabbat as a bride, and <strong>bows at each</strong> <strong>בּוֹאִי כַלָּה</strong>."] },
+          { hebrew: "גַּם בְּשִׂמְחָה וּבְצָהֳלָה", transliteration: "gam besimcha uvetzohola", stress: "gam be-sim-CHA u-ve-tzo-ho-LA", english: "With joy and jubilation" },
           { hebrew: "תּוֹךְ אֱמוּנֵי עַם סְגֻלָּה", transliteration: "toch emunei am segula", stress: "toch e-mu-NEI am se-gu-LA", english: "Among the faithful of the treasured people" },
           { hebrew: "בּוֹאִי כַלָּה בּוֹאִי כַלָּה", transliteration: "boi chala boi chala", stress: "bo-I cha-LA bo-I cha-LA", english: "Come, O bride! Come, O bride!",
             notes: ["<strong>כַלָּה</strong> — pronounce <em>cha-LA</em> with a guttural ח, not <em>ka-LA</em>. The quiz cannot distinguish the two, but use ח for correct pronunciation."] }
@@ -2096,6 +2098,13 @@
       requestAnimationFrame(() => { updateNavCurrent(); scrollToPractice(); revealInSidebar(document.getElementById('map-btn')); });
     }
     document.getElementById('map-btn').addEventListener('click', showServiceMap);
+    document.getElementById('map-icon-btn').addEventListener('click', () => {
+      if (isListening && recognition) { try { recognition.stop(); } catch (e) {} }
+      if (currentAudio) { currentAudio.pause(); currentAudio = null; }
+      window.speechSynthesis && window.speechSynthesis.cancel();
+      hideWordBubble();
+      showServiceMap();
+    });
     document.querySelectorAll('#map-landing .amida-section-item[data-prayer]').forEach(item => {
       item.addEventListener('click', () => switchPrayer(item.dataset.prayer));
     });
@@ -3755,7 +3764,7 @@
     document.getElementById('begin-btn').addEventListener('click', () => {
       document.getElementById('welcome-screen').classList.add('hidden');
       document.getElementById('main-layout').classList.remove('hidden');
-      switchPrayer(currentPrayer);
+      showServiceMap();
     });
 
     // Opened from a prayer link? Go straight to it.
